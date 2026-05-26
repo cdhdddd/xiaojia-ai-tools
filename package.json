@@ -1,0 +1,36 @@
+﻿{
+  "name": "@xiaojia/ai-tools",
+  "version": "0.1.0",
+  "description": "AI-powered developer tools suite - auto commit, review, document, changelog",
+  "main": "dist/index.js",
+  "license": "MIT",
+  "homepage": "https://github.com/CDHDDD/xiaojia-ai-tools",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CDHDDD/xiaojia-ai-tools.git"
+  },
+  "bugs": {
+    "url": "https://github.com/CDHDDD/xiaojia-ai-tools/issues"
+  },
+  "keywords": [
+    "ai",
+    "git",
+    "commit",
+    "code-review",
+    "developer-tools",
+    "automation",
+    "changelog"
+  ],
+  "workspaces": [
+    "packages/*"
+  ],
+  "bin": {
+    "xj-commit": "./packages/ai-commit/bin/cli.js",
+    "xj-review": "./packages/ai-review/bin/cli.js",
+    "xj-doc": "./packages/ai-doc/bin/cli.js",
+    "xj-changelog": "./packages/ai-changelog/bin/cli.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

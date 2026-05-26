@@ -1,0 +1,13 @@
+{
+  "name": "@xiaojia/ai-changelog",
+  "version": "0.1.0",
+  "description": "AI-powered changelog generator from git history",
+  "main": "src/index.js",
+  "bin": {
+    "xj-changelog": "./bin/cli.js"
+  },
+  "keywords": ["changelog", "git", "release-notes", "automation"],
+  "dependencies": {
+    "simple-git": "^3.27.0"
+  }
+}
